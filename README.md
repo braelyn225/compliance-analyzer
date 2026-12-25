@@ -82,6 +82,16 @@ Accepted status values: `Implemented`, `Partially Implemented`, `Not Implemented
 
 To regenerate the README preview image, install the optional `matplotlib` package and run `python examples/make_preview.py`.
 
+## Related completed coursework
+
+- IT 140 — Introduction to Scripting
+- IT 145 — Foundations in Application Development
+- DAD 220 — Introduction to Structured Database Environments
+- CS 260 — Data Structures and Algorithms (transfer credit)
+- CYB 200 — Cybersecurity Foundations (transfer credit)
+
+These courses provide relevant academic foundations for this independent educational portfolio project; the project is not represented as a submitted course assignment.
+
 ## Portfolio
 
 Built as a self-directed cybersecurity/GRC demonstration. See the [GRC portfolio](https://github.com/braelyn225/grc-portfolio) for related risk, audit, access control, and vendor management artifacts.
