@@ -34,6 +34,3 @@ DE.CM-4,Malicious code detected,NIST CSF,Detect,Implemented,CrowdStrike EDR with
 RS.RP-1,Response plan executed during or after event,NIST CSF,Respond,Not Implemented,,CISO,
 RS.CO-1,Personnel know their roles in incident response,NIST CSF,Respond,Not Implemented,,CISO,
 RC.RP-1,Recovery plan executed during or after event,NIST CSF,Recover,Not Implemented,,IT Manager,
-```
-
----
